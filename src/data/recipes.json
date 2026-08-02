@@ -1,0 +1,757 @@
+[
+  {
+    "slug": "calcifers-classic-bacon-and-eggs",
+    "title": "Calcifer's Classic Bacon & Eggs",
+    "movie": "Howl's Moving Castle",
+    "mealType": "Breakfast",
+    "tags": ["Skillet", "Quick", "Comfort Food"],
+    "blurb": "Thick-cut bacon and sunny eggs sizzled over a grumbling fire demon. Best eaten straight from the pan with a hunk of crusty bread.",
+    "quote": "\"May all your bacon burn.\" — Calcifer",
+    "servings": "2 hungry wizards",
+    "totalTime": "15 min",
+    "difficulty": "Easy",
+    "image": "bacon-eggs",
+    "imageAlt": "Watercolor illustration of bacon and two sunny-side-up eggs in a cast iron skillet",
+    "ingredients": [
+      { "id": "c1", "amount": "6 slices", "item": "thick-cut smoked bacon" },
+      { "id": "c2", "amount": "4", "item": "large eggs", "note": "as fresh as you can find" },
+      { "id": "c3", "amount": "2 thick slices", "item": "crusty country bread" },
+      { "id": "c4", "amount": "1 knob", "item": "salted butter" },
+      { "id": "c5", "amount": "1 wedge", "item": "sharp cheddar", "note": "for the side" },
+      { "id": "c6", "amount": "to taste", "item": "flaky sea salt & cracked pepper" },
+      { "id": "c7", "amount": "1 handful", "item": "chopped chives" }
+    ],
+    "steps": [
+      {
+        "id": "cs1",
+        "text": "Set a heavy cast iron skillet over medium heat and let it warm for 2 minutes, until a drop of water skitters across the surface."
+      },
+      {
+        "id": "cs2",
+        "text": "Lay the bacon in the cold-ish pan in a single layer. Cook for 5 minutes, turning once, until the edges ruffle and turn deep amber. Move to a plate, leaving the fat behind."
+      },
+      {
+        "id": "cs3",
+        "text": "Crack the eggs gently into the bacon fat. Tilt the pan and spoon the hot fat over the whites for 3 minutes, until the whites are set and lacy but the yolks still wobble."
+      },
+      {
+        "id": "cs4",
+        "text": "Butter the bread and toast it in the corner of the pan for 2 minutes per side until golden."
+      },
+      {
+        "id": "cs5",
+        "text": "Slide everything onto warm plates. Scatter with chives, salt and pepper, and tuck the cheddar alongside. Eat immediately, before the fire complains."
+      }
+    ]
+  },
+  {
+    "slug": "spirited-away-red-bean-steamed-buns",
+    "title": "Spirited Away Red Bean Steamed Buns",
+    "movie": "Spirited Away",
+    "mealType": "Snack",
+    "tags": ["Steamed", "Sweet", "Make Ahead"],
+    "blurb": "Cloud-soft buns hiding a pool of sweet red bean paste — the kind a friend presses into your hands when you need to cry a little.",
+    "quote": "\"Eat it. You have to eat some of the food from this world.\" — Haku",
+    "servings": "8 buns",
+    "totalTime": "2 hr 15 min",
+    "difficulty": "Medium",
+    "image": "red-bean-buns",
+    "imageAlt": "Watercolor illustration of fluffy white steamed buns in a bamboo steamer with red bean filling",
+    "ingredients": [
+      { "id": "s1", "amount": "300 g", "item": "cake flour", "note": "sifted twice" },
+      { "id": "s2", "amount": "5 g", "item": "instant yeast" },
+      { "id": "s3", "amount": "40 g", "item": "caster sugar" },
+      { "id": "s4", "amount": "160 ml", "item": "warm milk", "note": "just above body temperature" },
+      { "id": "s5", "amount": "20 g", "item": "neutral oil" },
+      { "id": "s6", "amount": "3 g", "item": "fine salt" },
+      { "id": "s7", "amount": "240 g", "item": "sweet red bean paste (anko)" },
+      { "id": "s8", "amount": "8 squares", "item": "parchment paper" }
+    ],
+    "steps": [
+      {
+        "id": "ss1",
+        "text": "Whisk the flour, yeast, sugar and salt in a wide bowl. Pour in the warm milk and oil, then bring the dough together with your hands."
+      },
+      {
+        "id": "ss2",
+        "text": "Knead on a lightly floured board for 10 minutes, until the dough is smooth, soft and no longer tacky."
+      },
+      {
+        "id": "ss3",
+        "text": "Cover with a damp cloth and let rise somewhere warm for 60 minutes, until doubled and puffed."
+      },
+      {
+        "id": "ss4",
+        "text": "Roll the red bean paste into 8 equal balls. Divide the dough into 8 pieces, flatten each into a disc thicker in the centre, then wrap the paste and pleat the edges closed."
+      },
+      {
+        "id": "ss5",
+        "text": "Set each bun seam-side down on parchment inside a bamboo steamer. Rest for 20 minutes so they relax and swell."
+      },
+      {
+        "id": "ss6",
+        "text": "Steam over rolling water for 15 minutes without lifting the lid, then turn off the heat and wait 5 minutes before opening so the buns don't wrinkle."
+      }
+    ]
+  },
+  {
+    "slug": "kikis-herring-and-pumpkin-pot-pie",
+    "title": "Kiki's Herring and Pumpkin Pot Pie",
+    "movie": "Kiki's Delivery Service",
+    "mealType": "Dinner",
+    "tags": ["Baked", "Comfort Food", "Seaside"],
+    "blurb": "A golden lattice over sweet roasted pumpkin and salty herring. Worth flying through a thunderstorm to deliver.",
+    "quote": "\"It's my grandma's recipe. She let me help.\"",
+    "servings": "4 to 6",
+    "totalTime": "1 hr 30 min",
+    "difficulty": "Hearty",
+    "image": "pumpkin-pot-pie",
+    "imageAlt": "Watercolor illustration of a golden herring and pumpkin pot pie in a ceramic baking dish",
+    "ingredients": [
+      { "id": "k1", "amount": "600 g", "item": "kabocha or butternut pumpkin", "note": "peeled, cubed" },
+      { "id": "k2", "amount": "4 fillets", "item": "smoked or salted herring", "note": "bones picked out" },
+      { "id": "k3", "amount": "1", "item": "yellow onion", "note": "finely diced" },
+      { "id": "k4", "amount": "2 cloves", "item": "garlic, minced" },
+      { "id": "k5", "amount": "30 g", "item": "butter" },
+      { "id": "k6", "amount": "30 g", "item": "plain flour" },
+      { "id": "k7", "amount": "350 ml", "item": "whole milk", "note": "warmed" },
+      { "id": "k8", "amount": "100 ml", "item": "cream" },
+      { "id": "k9", "amount": "2 sprigs", "item": "thyme" },
+      { "id": "k10", "amount": "1 sheet", "item": "all-butter puff pastry" },
+      { "id": "k11", "amount": "1", "item": "egg", "note": "beaten, for glazing" },
+      { "id": "k12", "amount": "to taste", "item": "salt, pepper & a rasp of nutmeg" }
+    ],
+    "steps": [
+      {
+        "id": "ks1",
+        "text": "Heat the oven to 200°C / 400°F. Toss the pumpkin with oil and salt and roast for 20 minutes, until the edges caramelise but the cubes still hold their shape."
+      },
+      {
+        "id": "ks2",
+        "text": "Meanwhile melt the butter in a wide pan and soften the onion and garlic for 8 minutes over gentle heat, until translucent and sweet."
+      },
+      {
+        "id": "ks3",
+        "text": "Stir in the flour and cook for 2 minutes, then pour in the warm milk a splash at a time, whisking until you have a glossy sauce. Add the cream, thyme and nutmeg."
+      },
+      {
+        "id": "ks4",
+        "text": "Fold in the roasted pumpkin and flaked herring. Season carefully — the fish brings its own salt. Tip into a deep pie dish and let it cool for 10 minutes."
+      },
+      {
+        "id": "ks5",
+        "text": "Lay the pastry over the top, crimp the edges, cut a little fish shape from the offcuts for the lid, and brush everything with beaten egg."
+      },
+      {
+        "id": "ks6",
+        "text": "Bake for 45 minutes, until the pastry is deep gold and the filling bubbles at the edges. Rest for 10 minutes before serving with a green salad."
+      }
+    ]
+  },
+  {
+    "slug": "ponyos-hot-ham-and-egg-ramen",
+    "title": "Ponyo's Ham & Egg Ramen",
+    "movie": "Ponyo",
+    "mealType": "Lunch",
+    "tags": ["Comfort Food", "Quick", "Noodles"],
+    "blurb": "Steaming curly noodles in rich hot broth, crowned with two thick juicy slices of ham, a tender soft-boiled egg, and green onions while the storm rages outside.",
+    "quote": "\"Ham! I love ham!\" — Ponyo",
+    "servings": "2 cheerful bowls",
+    "totalTime": "10 min",
+    "difficulty": "Easy",
+    "image": "ponyo-ramen",
+    "imageAlt": "Watercolor illustration of steaming instant ramen with thick ham slices, soft-boiled egg, and green scallions",
+    "ingredients": [
+      { "id": "p1", "amount": "2 packs", "item": "Japanese shoyu instant ramen noodles" },
+      { "id": "p2", "amount": "4 thick slices", "item": "cooked ham", "note": "cut into thick half-moons" },
+      { "id": "p3", "amount": "2", "item": "soft-boiled eggs", "note": "halved to show golden yolks" },
+      { "id": "p4", "amount": "3 stalks", "item": "scallions / green onions", "note": "thinly sliced" },
+      { "id": "p5", "amount": "700 ml", "item": "boiling water" },
+      { "id": "p6", "amount": "1 tsp", "item": "toasted sesame oil" }
+    ],
+    "steps": [
+      {
+        "id": "ps1",
+        "text": "Place the dried ramen noodle bricks and soup seasonings directly into two deep ceramic bowls."
+      },
+      {
+        "id": "ps2",
+        "text": "Pour the 700 ml of rolling boiling water over the noodles until fully submerged."
+      },
+      {
+        "id": "ps3",
+        "text": "Carefully arrange the thick ham slices and halved soft-boiled eggs on top of the noodles."
+      },
+      {
+        "id": "ps4",
+        "text": "Cover the bowls tightly with lids or dinner plates and let steep undisturbed for 3 minutes."
+      },
+      {
+        "id": "ps5",
+        "text": "Uncover with excitement! Drizzle with toasted sesame oil, scatter fresh green scallions, and serve with a warm mug of honey milk tea."
+      }
+    ]
+  },
+  {
+    "slug": "satsukis-lunchbox-bento",
+    "title": "Satsuki's Lunch Bento Box",
+    "movie": "My Neighbor Totoro",
+    "mealType": "Lunch",
+    "tags": ["Bento", "Traditional", "Seaside"],
+    "blurb": "A nostalgic tin bento lovingly packed for school and family: fluffy Japanese rice centered with sour red umeboshi plum, grilled fish, edamame, and pink sakura denbu.",
+    "quote": "\"Dad, here is your bento! Mei, yours is ready too!\" — Satsuki",
+    "servings": "2 bento boxes",
+    "totalTime": "25 min",
+    "difficulty": "Easy",
+    "image": "totoro-bento",
+    "imageAlt": "Watercolor illustration of a metal bento box packed with rice, umeboshi, small grilled fish, edamame, and pink sakura denbu",
+    "ingredients": [
+      { "id": "t1", "amount": "3 cups", "item": "cooked Japanese short-grain rice", "note": "steamed and cooled slightly" },
+      { "id": "t2", "amount": "2", "item": "Japanese umeboshi (pickled plums)" },
+      { "id": "t3", "amount": "4", "item": "shishamo (smelt) or small salted fish" },
+      { "id": "t4", "amount": "1/2 cup", "item": "edamame beans", "note": "boiled in salted water and shelled" },
+      { "id": "t5", "amount": "2 tbsp", "item": "sakura denbu (pink seasoned codfish flakes)" },
+      { "id": "t6", "amount": "1 tbsp", "item": "sesame oil for pan grilling" }
+    ],
+    "steps": [
+      {
+        "id": "ts1",
+        "text": "Brush a skillet with sesame oil over medium heat. Grill the small fish for 4 minutes per side until golden and crispy."
+      },
+      {
+        "id": "ts2",
+        "text": "Fill rectangular metal bento tins halfway with warm steamed short-grain rice, packing gently with a wooden paddle."
+      },
+      {
+        "id": "ts3",
+        "text": "Press a bright red umeboshi plum directly in the center of each rice bed."
+      },
+      {
+        "id": "ts4",
+        "text": "Neatly lay the grilled fish along one side of the rice."
+      },
+      {
+        "id": "ts5",
+        "text": "Arrange a line of bright green edamame beans and dust the opposite edge with pink sakura denbu flakes for a vivid countryside palette. Allow to cool for 5 minutes before snapping the lid on."
+      }
+    ]
+  },
+  {
+    "slug": "pazus-morning-egg-toast",
+    "title": "Pazu's Fried Egg Morning Toast",
+    "movie": "Castle in the Sky",
+    "mealType": "Breakfast",
+    "tags": ["Quick", "Comfort Food", "Classic"],
+    "blurb": "Thick slices of rustic hearth bread toasted golden in salted butter, topped with a glistening sunny fried egg and sliced in half to share beneath morning skies.",
+    "quote": "\"Here, take this half. It's really good!\" — Pazu",
+    "servings": "2 adventurers",
+    "totalTime": "10 min",
+    "difficulty": "Easy",
+    "image": "pazu-toast",
+    "imageAlt": "Watercolor illustration of thick toasted bread with sunny-side-up fried egg cut in half",
+    "ingredients": [
+      { "id": "pz1", "amount": "2 extra thick slices", "item": "country sourdough or milk bread" },
+      { "id": "pz2", "amount": "2", "item": "farm fresh eggs" },
+      { "id": "pz3", "amount": "25 g", "item": "salted cultured butter" },
+      { "id": "pz4", "amount": "to taste", "item": "flaky sea salt" },
+      { "id": "pz5", "amount": "to taste", "item": "freshly cracked black pepper" },
+      { "id": "pz6", "amount": "1 whole", "item": "green apple", "note": "sliced for the mining pocket" }
+    ],
+    "steps": [
+      {
+        "id": "pzs1",
+        "text": "Melt half the butter in a heavy frying pan over medium-low heat. Lay the bread slices down and toast for 3 minutes until crunchy and golden brown, then flip and toast for 2 minutes more."
+      },
+      {
+        "id": "pzs2",
+        "text": "Transfer the toast to a wooden board. Melt the remaining butter in the same pan."
+      },
+      {
+        "id": "pzs3",
+        "text": "Crack the eggs gently into the sizzling butter. Cook sunny-side up for 3 minutes until the whites are fully set with crispy ruffled edges and rich liquid yolks."
+      },
+      {
+        "id": "pzs4",
+        "text": "Carefully slide one fried egg atop each toast slice. Season with flaky salt and pepper, cut in half, and share generously."
+      }
+    ]
+  },
+  {
+    "slug": "whisper-of-the-heart-nabeyaki-udon",
+    "title": "Steaming Nabeyaki Udon",
+    "movie": "Whisper of the Heart",
+    "mealType": "Comfort Food",
+    "tags": ["Noodles", "Clay Pot", "Warmth"],
+    "blurb": "A piping-hot earthenware pot filled with chewy udon noodles, umami dashi broth, shiitake mushrooms, tender spinach, and an egg cracked into the rolling simmer.",
+    "quote": "\"Eat while it's hot, Shizuku. You've worked so hard.\" — Grandpa Nishi",
+    "servings": "2 steaming bowls",
+    "totalTime": "30 min",
+    "difficulty": "Medium",
+    "image": "nabeyaki-udon",
+    "imageAlt": "Watercolor illustration of simmering Nabeyaki Udon in a Japanese clay pot with shiitake, egg, and fish cake",
+    "ingredients": [
+      { "id": "u1", "amount": "2 packs (400 g)", "item": "fresh sanuki udon noodles" },
+      { "id": "u2", "amount": "800 ml", "item": "dashi stock (kombu and bonito)" },
+      { "id": "u3", "amount": "3 tbsp", "item": "Japanese soy sauce" },
+      { "id": "u4", "amount": "2 tbsp", "item": "mirin" },
+      { "id": "u5", "amount": "1 tsp", "item": "sugar" },
+      { "id": "u6", "amount": "4", "item": "fresh shiitake mushrooms", "note": "caps scored with a star" },
+      { "id": "u7", "amount": "2", "item": "fresh eggs" },
+      { "id": "u8", "amount": "6 slices", "item": "kamaboko (pink spiral fish cake)" },
+      { "id": "u9", "amount": "1 cup", "item": "baby spinach leaves" },
+      { "id": "u10", "amount": "2 stalks", "item": "scallions", "note": "sliced diagonally" }
+    ],
+    "steps": [
+      {
+        "id": "us1",
+        "text": "In a clay donabe pot or medium saucepan, combine the dashi stock, soy sauce, mirin, and sugar. Bring to a gentle boil for 3 minutes to dissolve the flavors."
+      },
+      {
+        "id": "us2",
+        "text": "Add the thick fresh udon noodles and scored shiitake mushrooms into the simmering broth. Cook for 5 minutes until noodles are tender and springy."
+      },
+      {
+        "id": "us3",
+        "text": "Arrange the kamaboko fish cakes and fresh spinach neatly around the edges."
+      },
+      {
+        "id": "us4",
+        "text": "Crack the eggs gently into the center of the pot. Cover with the lid and simmer on low for 3 minutes until the egg whites turn opaque but the yolks remain soft."
+      },
+      {
+        "id": "us5",
+        "text": "Remove from heat, garnish with fresh scallions, and serve bubbling hot straight from the earthenware pot."
+      }
+    ]
+  },
+  {
+    "slug": "porco-rosso-salmon-cream-pasta",
+    "title": "Hotel Adriano Salmon & Cream Pasta",
+    "movie": "Porco Rosso",
+    "mealType": "Dinner",
+    "tags": ["Pasta", "Seaside", "Rich"],
+    "blurb": "Tender pan-seared Adriatic salmon fillet folded into silky white wine and fresh dill cream sauce over al dente spaghetti, enjoyed by seaside pilots.",
+    "quote": "\"I'd rather be a pig than a fascist.\" — Porco",
+    "servings": "2 pilots",
+    "totalTime": "25 min",
+    "difficulty": "Medium",
+    "image": "porco-pasta",
+    "imageAlt": "Watercolor illustration of spaghetti pasta with salmon chunks in a rich white wine cream dill sauce",
+    "ingredients": [
+      { "id": "pr1", "amount": "250 g", "item": "spaghetti or fettuccine" },
+      { "id": "pr2", "amount": "300 g", "item": "fresh salmon fillet", "note": "skin removed, cut into bite-sized chunks" },
+      { "id": "pr3", "amount": "2 tbsp", "item": "extra virgin olive oil" },
+      { "id": "pr4", "amount": "2 cloves", "item": "garlic", "note": "thinly sliced" },
+      { "id": "pr5", "amount": "80 ml", "item": "dry white wine" },
+      { "id": "pr6", "amount": "180 ml", "item": "heavy whipping cream" },
+      { "id": "pr7", "amount": "1/2 cup", "item": "freshly grated Parmigiano-Reggiano" },
+      { "id": "pr8", "amount": "2 tbsp", "item": "fresh dill & flat-leaf parsley", "note": "chopped" },
+      { "id": "pr9", "amount": "to taste", "item": "sea salt and freshly cracked black pepper" }
+    ],
+    "steps": [
+      {
+        "id": "prs1",
+        "text": "Bring a large pot of salted water to a rolling boil. Cook the spaghetti for 8 minutes until al dente, reserving 1/2 cup of pasta water before draining."
+      },
+      {
+        "id": "prs2",
+        "text": "Heat olive oil in a wide skillet over medium-high heat. Season salmon chunks with salt and pepper, then sear for 3 minutes until light golden on all sides. Transfer to a side plate."
+      },
+      {
+        "id": "prs3",
+        "text": "Turn heat to medium, add sliced garlic, and sauté for 1 minute until fragrant. Pour in the white wine and let it bubble and reduce for 2 minutes."
+      },
+      {
+        "id": "prs4",
+        "text": "Pour in the heavy cream and simmer gently for 4 minutes until the sauce lightly coats the back of a spoon. Stir in the parmesan cheese."
+      },
+      {
+        "id": "prs5",
+        "text": "Toss the drained pasta into the skillet. Gently fold in the seared salmon and fresh dill, warming through for 2 minutes. Garnish with parsley and cracked black pepper."
+      }
+    ]
+  },
+  {
+    "slug": "the-wind-rises-siberia-cake",
+    "title": "The Wind Rises Siberian Sweet Cake",
+    "movie": "The Wind Rises",
+    "mealType": "Dessert",
+    "tags": ["Baking", "Sweet", "Nostalgic"],
+    "blurb": "A beloved Taisho-era confection: two cloud-soft, golden castella sponge cake slabs sandwiching a cool, glossy tier of sweet azuki bean yokan jelly.",
+    "quote": "\"The wind is rising! We must try to live.\" — Paul Valéry",
+    "servings": "6 delicate slices",
+    "totalTime": "1 hr 45 min",
+    "difficulty": "Medium",
+    "image": "siberian-cake",
+    "imageAlt": "Watercolor illustration of triangular slices of Japanese Siberia cake with yellow sponge and dark red bean jelly",
+    "ingredients": [
+      { "id": "w1", "amount": "4", "item": "large eggs", "note": "at room temperature" },
+      { "id": "w2", "amount": "100 g", "item": "granulated sugar" },
+      { "id": "w3", "amount": "2 tbsp", "item": "honey", "note": "dissolved in 1 tbsp warm water" },
+      { "id": "w4", "amount": "100 g", "item": "bread flour or cake flour", "note": "sifted" },
+      { "id": "w5", "amount": "300 g", "item": "sweet red bean paste (koshian)" },
+      { "id": "w6", "amount": "4 g", "item": "agar-agar powder (kanten)" },
+      { "id": "w7", "amount": "180 ml", "item": "water" }
+    ],
+    "steps": [
+      {
+        "id": "ws1",
+        "text": "Preheat oven to 160°C / 320°F. Line an 8x8 inch square baking tin with parchment paper."
+      },
+      {
+        "id": "ws2",
+        "text": "Whip the eggs and sugar with an electric mixer for 8 minutes on high speed until pale, thick, and ribbon-like. Fold in the honey water and sifted flour gently with a spatula."
+      },
+      {
+        "id": "ws3",
+        "text": "Pour the batter into the tin and bake for 30 minutes until golden and springy. Cool completely, then slice horizontally into two equal cake layers."
+      },
+      {
+        "id": "ws4",
+        "text": "In a small saucepan, whisk water and agar-agar powder together. Bring to a boil and simmer for 2 minutes, then whisk in the sweet red bean paste until smooth and glossy."
+      },
+      {
+        "id": "ws5",
+        "text": "Place the bottom sponge layer back into the parchment-lined tin. Pour the warm yokan mixture evenly over it, then place the second sponge layer on top."
+      },
+      {
+        "id": "ws6",
+        "text": "Refrigerate for 60 minutes until set. Slice into classic triangular portions and serve with warm sencha green tea."
+      }
+    ]
+  },
+  {
+    "slug": "kikis-flying-witch-chocolate-cake",
+    "title": "Madam's Flying Witch Chocolate Cake",
+    "movie": "Kiki's Delivery Service",
+    "mealType": "Dessert",
+    "tags": ["Chocolate", "Baking", "Special Occasion"],
+    "blurb": "A rich, tender dark chocolate fudge cake coated in velvety chocolate ganache, decorated with delicate white royal icing lettering and a broomstick silhouette.",
+    "quote": "\"I want you to deliver this to Kiki. It has her name on it!\" — Madame",
+    "servings": "8 to 10 slices",
+    "totalTime": "1 hr 15 min",
+    "difficulty": "Hearty",
+    "image": "kiki-cake",
+    "imageAlt": "Watercolor illustration of a decadent dark chocolate cake decorated with white frosting writing and flying witch silhouette",
+    "ingredients": [
+      { "id": "kc1", "amount": "200 g", "item": "dark bittersweet chocolate (70%)", "note": "finely chopped" },
+      { "id": "kc2", "amount": "150 g", "item": "unsalted butter" },
+      { "id": "kc3", "amount": "150 g", "item": "caster sugar" },
+      { "id": "kc4", "amount": "4", "item": "large eggs", "note": "separated" },
+      { "id": "kc5", "amount": "60 g", "item": "all-purpose flour", "note": "sifted" },
+      { "id": "kc6", "amount": "30 g", "item": "Dutch-processed cocoa powder" },
+      { "id": "kc7", "amount": "150 ml", "item": "heavy whipping cream", "note": "for the ganache glaze" },
+      { "id": "kc8", "amount": "50 g", "item": "white royal icing", "note": "in a fine piping bag" }
+    ],
+    "steps": [
+      {
+        "id": "kcs1",
+        "text": "Preheat oven to 175°C / 350°F. Butter and dust an 8-inch round cake tin with cocoa powder."
+      },
+      {
+        "id": "kcs2",
+        "text": "Melt 150 g of dark chocolate and the butter together in a heatproof bowl set over simmering water for 4 minutes until glossy and smooth. Let cool slightly."
+      },
+      {
+        "id": "kcs3",
+        "text": "Whisk egg yolks and 100 g sugar until pale. Stir in the melted chocolate, then fold in the sifted flour and cocoa powder."
+      },
+      {
+        "id": "kcs4",
+        "text": "Beat egg whites with the remaining 50 g sugar for 5 minutes until stiff peaks form. Gently fold one-third into the chocolate batter, then fold in the rest."
+      },
+      {
+        "id": "kcs5",
+        "text": "Bake for 35 minutes until a skewer inserted comes out with a few moist crumbs. Cool completely on a wire rack."
+      },
+      {
+        "id": "kcs6",
+        "text": "Heat the cream until steaming, pour over remaining 50 g chocolate, and whisk into a silky ganache. Pour over the cake, chill for 20 minutes, and pipe 'Kiki' with white royal icing."
+      }
+    ]
+  },
+  {
+    "slug": "arriettys-rosemary-biscuits-and-mint-tea",
+    "title": "Arrietty's Rosemary Drop Biscuits & Mint Tea",
+    "movie": "The Secret World of Arrietty",
+    "mealType": "Drink",
+    "tags": ["Tea Time", "Herbal", "Baking"],
+    "blurb": "Fresh garden mint steeped with wildflower honey and a bay leaf, paired with crumbly golden drop biscuits baked with rosemary butter and tiny sugar crystals.",
+    "quote": "\"My world is small, but full of wonderful things.\" — Arrietty",
+    "servings": "2 tiny borrowers",
+    "totalTime": "20 min",
+    "difficulty": "Easy",
+    "image": "arrietty-tea",
+    "imageAlt": "Watercolor illustration of a teacup with golden herbal tea, fresh mint leaf, sugar cubes, and golden drop biscuits",
+    "ingredients": [
+      { "id": "a1", "amount": "1 cup", "item": "all-purpose flour" },
+      { "id": "a2", "amount": "1 tsp", "item": "baking powder" },
+      { "id": "a3", "amount": "50 g", "item": "cold unsalted butter", "note": "cubed" },
+      { "id": "a4", "amount": "1 sprig", "item": "fresh garden rosemary", "note": "finely minced" },
+      { "id": "a5", "amount": "80 ml", "item": "cold buttermilk or whole milk" },
+      { "id": "a6", "amount": "1 tbsp", "item": "turbinado raw sugar", "note": "for topping" },
+      { "id": "a7", "amount": "1 handful", "item": "fresh wild peppermint leaves" },
+      { "id": "a8", "amount": "2 tsp", "item": "wildflower honey" },
+      { "id": "a9", "amount": "500 ml", "item": "freshly boiled spring water" }
+    ],
+    "steps": [
+      {
+        "id": "as1",
+        "text": "Preheat oven to 200°C / 400°F. Line a baking sheet with parchment paper."
+      },
+      {
+        "id": "as2",
+        "text": "Rub the cold butter into the flour, baking powder, salt, and minced rosemary with your fingertips for 3 minutes until it resembles coarse breadcrumbs."
+      },
+      {
+        "id": "as3",
+        "text": "Stir in the milk until a soft dough forms. Drop spoonfuls onto the tray, sprinkle with turbinado sugar, and bake for 12 minutes until golden."
+      },
+      {
+        "id": "as4",
+        "text": "Bruise fresh mint leaves lightly in your palm. Place in a porcelain teapot with boiling water and steep for 5 minutes."
+      },
+      {
+        "id": "as5",
+        "text": "Pour into delicate teacups, stir in wildflower honey with tiny sugar cubes, and serve with the warm rosemary biscuits."
+      }
+    ]
+  },
+  {
+    "slug": "poppy-hill-crispy-aji-fry-breakfast",
+    "title": "Coquelicot Aji Fry Seaside Breakfast",
+    "movie": "From Up on Poppy Hill",
+    "mealType": "Breakfast",
+    "tags": ["Seaside", "Traditional", "Crispy"],
+    "blurb": "Crispy panko-breaded horse mackerel fillets served alongside hot steamed short-grain rice, silken tofu miso soup, shredded cabbage, and tangy Worcester sauce.",
+    "quote": "\"Fair winds and calm seas.\" — Umi",
+    "servings": "3 hungry boarders",
+    "totalTime": "30 min",
+    "difficulty": "Medium",
+    "image": "poppy-breakfast",
+    "imageAlt": "Watercolor illustration of crispy panko fried fish fillets with lemon, hot miso soup, white rice, and pickled vegetables",
+    "ingredients": [
+      { "id": "ph1", "amount": "6 fillets", "item": "fresh aji (horse mackerel)", "note": "butterflied and pin-bones removed" },
+      { "id": "ph2", "amount": "1/2 cup", "item": "all-purpose flour" },
+      { "id": "ph3", "amount": "1", "item": "egg", "note": "beaten with 1 tbsp water" },
+      { "id": "ph4", "amount": "1.5 cups", "item": "Japanese panko breadcrumbs" },
+      { "id": "ph5", "amount": "for frying", "item": "neutral vegetable oil" },
+      { "id": "ph6", "amount": "2 cups", "item": "finely shredded green cabbage" },
+      { "id": "ph7", "amount": "1", "item": "lemon", "note": "cut into wedges" },
+      { "id": "ph8", "amount": "600 ml", "item": "miso soup with silken tofu and wakame" },
+      { "id": "ph9", "amount": "3 bowls", "item": "freshly steamed Japanese rice" }
+    ],
+    "steps": [
+      {
+        "id": "phs1",
+        "text": "Lightly season mackerel fillets with salt and white pepper. Dust in flour, dip into beaten egg, and coat thoroughly in flaky panko breadcrumbs."
+      },
+      {
+        "id": "phs2",
+        "text": "Heat 1 inch of oil in a skillet to 175°C / 350°F. Fry the breaded fillets for 3 minutes per side until deeply golden and shatteringly crisp."
+      },
+      {
+        "id": "phs3",
+        "text": "Drain on a wire rack for 2 minutes to keep the crust light and airy."
+      },
+      {
+        "id": "phs4",
+        "text": "Assemble the morning meal: mound crisp shredded cabbage on each plate, rest two aji fry fillets beside it with a fresh lemon wedge."
+      },
+      {
+        "id": "phs5",
+        "text": "Serve with piping hot bowls of steamed white rice and savory tofu miso soup for a comforting seaside morning."
+      }
+    ]
+  },
+  {
+    "slug": "spirited-away-haku-magic-onigiri",
+    "title": "Haku's Tear-Stifling Magic Onigiri",
+    "movie": "Spirited Away",
+    "mealType": "Comfort Food",
+    "tags": ["Nostalgic", "Handmade", "Traditional", "Vegetarian"],
+    "blurb": "Plump Japanese short-grain rice molded by hand with a pinch of enchanted salt, filled with tart pickled umeboshi and wrapped in crisp toasted nori.",
+    "quote": "\"I cast a spell on it so it would give you energy. Eat it, you'll feel better.\" — Haku",
+    "servings": "4 rice balls",
+    "totalTime": "25 min",
+    "difficulty": "Easy",
+    "image": "haku-onigiri",
+    "imageAlt": "Watercolor illustration of handmade triangular onigiri rice balls wrapped with nori seaweed on bamboo leaves",
+    "ingredients": [
+      { "id": "ho1", "amount": "2 cups", "item": "uncooked Japanese short-grain rice", "note": "Koshihikari or sushi rice" },
+      { "id": "ho2", "amount": "2.25 cups", "item": "fresh cold spring water" },
+      { "id": "ho3", "amount": "4", "item": "Japanese pickled umeboshi plums", "note": "pitted" },
+      { "id": "ho4", "amount": "4 strips", "item": "roasted nori seaweed sheets" },
+      { "id": "ho5", "amount": "1 tsp", "item": "natural fine sea salt" },
+      { "id": "ho6", "amount": "1 tbsp", "item": "toasted white and black sesame seeds" }
+    ],
+    "steps": [
+      {
+        "id": "hos1",
+        "text": "Rinse the short-grain rice under cold water for 2 minutes until the water runs clear. Let drain for 15 minutes, then cook in water until tender and glistening."
+      },
+      {
+        "id": "hos2",
+        "text": "Turn the hot rice out into a wide wooden bowl and let cool for 5 minutes until comfortable to handle without burning your fingers."
+      },
+      {
+        "id": "hos3",
+        "text": "Wet your hands thoroughly with clean water and rub a generous pinch of sea salt across both palms to prevent sticking and flavor the grain."
+      },
+      {
+        "id": "hos4",
+        "text": "Scoop a handful of warm rice (about 1/2 cup), press a thumb indent into the center, and tuck one tart umeboshi plum inside."
+      },
+      {
+        "id": "hos5",
+        "text": "Fold rice over the center and cup your hands to gently shape it into a firm triangle. Wrap the base with a crisp strip of nori and sprinkle with sesame seeds."
+      },
+      {
+        "id": "hos6",
+        "text": "Hand to someone you love when words aren't enough to soothe their weary heart."
+      }
+    ]
+  },
+  {
+    "slug": "howls-honey-cardamom-milk-and-tart",
+    "title": "Howl's Steaming Honey-Cardamom Milk",
+    "movie": "Howl's Moving Castle",
+    "mealType": "Drink",
+    "tags": ["Soothing", "Warm", "Bedtime", "Sweet"],
+    "blurb": "Whole milk infused with crushed green cardamom pods, wildflower honey, and cinnamon, served beside warm golden baked cinnamon-apple galette.",
+    "quote": "\"There you are, sweetheart. Sorry I'm late, I was looking everywhere for you.\" — Howl",
+    "servings": "2 steaming mugs",
+    "totalTime": "12 min",
+    "difficulty": "Easy",
+    "image": "howl-honey-milk",
+    "imageAlt": "Watercolor illustration of a steaming ceramic mug of hot honey milk with cinnamon and an apple tart on a rustic cottage table",
+    "ingredients": [
+      { "id": "hm1", "amount": "500 ml", "item": "whole milk", "note": "or rich oat milk" },
+      { "id": "hm2", "amount": "3 tbsp", "item": "wildflower mountain honey" },
+      { "id": "hm3", "amount": "4 pods", "item": "green cardamom", "note": "lightly cracked" },
+      { "id": "hm4", "amount": "1 stick", "item": "Ceylon cinnamon" },
+      { "id": "hm5", "amount": "1 pinch", "item": "freshly grated nutmeg" },
+      { "id": "hm6", "amount": "1/2 tsp", "item": "pure vanilla bean paste" },
+      { "id": "hm7", "amount": "2 slices", "item": "baked spiced apple tart", "note": "for pairing" }
+    ],
+    "steps": [
+      {
+        "id": "hms1",
+        "text": "Pour the milk into a small enameled saucepan. Add the cracked cardamom pods and cinnamon stick."
+      },
+      {
+        "id": "hms2",
+        "text": "Warm over low heat for 8 minutes, whisking occasionally, until tiny bubbles ring the edge. Never let it boil."
+      },
+      {
+        "id": "hms3",
+        "text": "Whisk in the wildflower honey and vanilla bean paste until fully dissolved and fragrant."
+      },
+      {
+        "id": "hms4",
+        "text": "Froth vigorously with a small whisk for 1 minute until a thick velvety foam crowns the surface."
+      },
+      {
+        "id": "hms5",
+        "text": "Strain into two heavy ceramic mugs. Dust with fresh nutmeg and serve warm alongside slices of apple tart."
+      }
+    ]
+  },
+  {
+    "slug": "spirited-away-lins-giant-steamed-bao",
+    "title": "Lin's Balcony Giant Pork & Shiitake Bao",
+    "movie": "Spirited Away",
+    "mealType": "Dinner",
+    "tags": ["Steamed", "Savory", "Bathhouse", "Hearty"],
+    "blurb": "Oversized pillowy steamed buns packed with juicy pork, ginger-soaked shiitake mushrooms, bamboo shoots, and fragrant scallion sesame oil.",
+    "quote": "\"Don't tell the boss. Take this and eat up!\" — Lin",
+    "servings": "6 giant buns",
+    "totalTime": "1 hr 40 min",
+    "difficulty": "Hearty",
+    "image": "giant-spirit-bao",
+    "imageAlt": "Watercolor illustration of a giant steaming pork baozi broken open to reveal savory meat filling in a bamboo steamer",
+    "ingredients": [
+      { "id": "gb1", "amount": "300 g", "item": "ground pork", "note": "with generous fat marbling" },
+      { "id": "gb2", "amount": "6", "item": "dried shiitake mushrooms", "note": "rehydrated and finely diced" },
+      { "id": "gb3", "amount": "1/2 cup", "item": "finely chopped bamboo shoots" },
+      { "id": "gb4", "amount": "3 stalks", "item": "scallions", "note": "minced" },
+      { "id": "gb5", "amount": "1 tbsp", "item": "fresh grated ginger" },
+      { "id": "gb6", "amount": "1.5 tbsp", "item": "dark soy sauce & oyster sauce" },
+      { "id": "gb7", "amount": "1 tbsp", "item": "toasted sesame oil" },
+      { "id": "gb8", "amount": "350 g", "item": "bao flour (low gluten flour)" },
+      { "id": "gb9", "amount": "1 tsp", "item": "instant yeast" },
+      { "id": "gb10", "amount": "2 tbsp", "item": "sugar & warm water" }
+    ],
+    "steps": [
+      {
+        "id": "gbs1",
+        "text": "Mix bao flour, yeast, sugar, and warm water. Knead into a soft supple dough for 10 minutes, cover, and let proof for 45 minutes until doubled."
+      },
+      {
+        "id": "gbs2",
+        "text": "Combine pork, diced shiitakes, bamboo shoots, scallions, ginger, soy sauces, and sesame oil. Stir vigorously in one direction for 4 minutes until sticky and emulsified."
+      },
+      {
+        "id": "gbs3",
+        "text": "Divide dough into 6 generous rounds. Roll each out with thicker centers and thinner edges."
+      },
+      {
+        "id": "gbs4",
+        "text": "Heap generous mounds of filling into each wrapper. Pleat around the circumference with 16 to 18 folds, pinching firmly at the crown."
+      },
+      {
+        "id": "gbs5",
+        "text": "Place buns on parchment in a bamboo steamer. Rest for 15 minutes, then steam over boiling water for 18 minutes."
+      },
+      {
+        "id": "gbs6",
+        "text": "Turn off heat and let sit covered for 3 minutes before opening to keep buns impossibly smooth and fluffy."
+      }
+    ]
+  },
+  {
+    "slug": "princess-mononoke-mountain-okayu",
+    "title": "San & Ashitaka's Restorative Mountain Okayu",
+    "movie": "Princess Mononoke",
+    "mealType": "Comfort Food",
+    "tags": ["Restorative", "Forest", "Healing", "Simmered"],
+    "blurb": "A nourishing, slow-simmered rice porridge enriched with kombu dashi, forest nameko mushrooms, mountain herbs, and delicate flaked river fish.",
+    "quote": "\"Eat this. It will give you your strength back.\" — San",
+    "servings": "2 generous bowls",
+    "totalTime": "45 min",
+    "difficulty": "Easy",
+    "image": "mononoke-porridge",
+    "imageAlt": "Watercolor illustration of a ceramic bowl filled with steaming rice porridge, forest mushrooms, and herbs",
+    "ingredients": [
+      { "id": "mo1", "amount": "3/4 cup", "item": "Japanese short-grain rice" },
+      { "id": "mo2", "amount": "5 cups", "item": "kombu and shiitake dashi broth" },
+      { "id": "mo3", "amount": "1 fillet", "item": "lightly salted grilled trout or salmon", "note": "flaked" },
+      { "id": "mo4", "amount": "1 cup", "item": "mixed wild forest mushrooms", "note": "shimeji or nameko" },
+      { "id": "mo5", "amount": "1 thumb", "item": "fresh ginger", "note": "cut into needle-thin matchsticks" },
+      { "id": "mo6", "amount": "1 tbsp", "item": "light soy sauce (usukuchi)" },
+      { "id": "mo7", "amount": "2 tbsp", "item": "mitsuba or fresh wild parsley", "note": "for garnish" }
+    ],
+    "steps": [
+      {
+        "id": "mos1",
+        "text": "Wash the rice and place in a heavy ceramic donabe or Dutch oven with the dashi broth and ginger matchsticks."
+      },
+      {
+        "id": "mos2",
+        "text": "Bring to a boil over medium heat, then reduce to the gentlest simmer. Cover with lid slightly askew and cook for 30 minutes, stirring occasionally so grains blossom."
+      },
+      {
+        "id": "mos3",
+        "text": "Add the sliced wild forest mushrooms and light soy sauce. Simmer gently for 8 minutes until mushrooms are tender and silky."
+      },
+      {
+        "id": "mos4",
+        "text": "Ladle the thick, comforting porridge into earthy pottery bowls. Crown with flaked grilled trout, fresh mitsuba herbs, and a drop of sesame oil."
+      },
+      {
+        "id": "mos5",
+        "text": "Eat slowly beside a mountain campfire or on a chilly winter evening to restore spirit and body."
+      }
+    ]
+  }
+]

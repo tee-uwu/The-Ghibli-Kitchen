@@ -1,0 +1,879 @@
+[
+  {
+    "id": "calcifers-cream-stew",
+    "title": "Calcifer's Cream Stew",
+    "movieInspiration": "Howl's Moving Castle",
+    "tags": ["Dinner","Comfort Food","Soup"],
+    "prepTime": "20 min",
+    "cookTime": "35 min",
+    "servings": "4",
+    "difficulty": "Easy",
+    "description": "A rich cream stew slowly simmered over Calcifer's magical flames, perfect after a cold journey.",
+    "tip": "Fresh thyme added at the end keeps the stew fragrant.",
+    "ingredients": [
+      "2 chicken breasts, cubed",
+      "2 tbsp butter",
+      "1 onion, diced",
+      "2 carrots, sliced",
+      "2 potatoes, cubed",
+      "2 cups mushrooms",
+      "3 cups chicken stock",
+      "1 cup heavy cream",
+      "2 tbsp flour",
+      "1 tsp thyme",
+      "Salt",
+      "Black pepper"
+    ],
+    "instructions": [
+      "Melt butter and cook the onion for 5 minutes until translucent.",
+      "Add chicken and brown for 6 minutes.",
+      "Add carrots, potatoes, mushrooms and flour, stirring for 2 minutes.",
+      "Pour in chicken stock and simmer for 25 minutes.",
+      "Stir in heavy cream and thyme then cook for 5 minutes.",
+      "Season with salt and pepper before serving."
+    ]
+  },
+  {
+    "id": "ponyos-ramen",
+    "title": "Ponyo's Cozy Ramen",
+    "movieInspiration": "Ponyo",
+    "tags": ["Dinner","Noodles","Comfort Food"],
+    "prepTime": "10 min",
+    "cookTime": "15 min",
+    "servings": "2",
+    "difficulty": "Easy",
+    "description": "Simple instant ramen elevated with fresh toppings just like Ponyo's unforgettable meal.",
+    "tip": "Use soft-boiled eggs for the perfect creamy yolk.",
+    "ingredients": [
+      "2 packs ramen noodles",
+      "4 cups chicken broth",
+      "2 slices ham",
+      "2 eggs",
+      "2 green onions",
+      "1 sheet nori",
+      "Sesame seeds"
+    ],
+    "instructions": [
+      "Bring chicken broth to a boil for 5 minutes.",
+      "Cook ramen noodles for 3 minutes.",
+      "Boil eggs for 7 minutes and peel.",
+      "Slice ham into strips.",
+      "Serve noodles in broth topped with eggs, ham, nori and green onions."
+    ]
+  },
+  {
+    "id": "totoro-acorn-mochi",
+    "title": "Totoro Acorn Mochi",
+    "movieInspiration": "My Neighbor Totoro",
+    "tags": ["Dessert","Snack"],
+    "prepTime": "15 min",
+    "cookTime": "20 min",
+    "servings": "10",
+    "difficulty": "Medium",
+    "description": "Soft chewy mochi dusted with roasted soybean flour inspired by Totoro's forest treasures.",
+    "tip": "Wet your hands before shaping the mochi.",
+    "ingredients": [
+      "1 cup mochiko flour",
+      "3/4 cup water",
+      "1/4 cup sugar",
+      "Potato starch",
+      "Kinako powder"
+    ],
+    "instructions": [
+      "Mix mochiko, sugar and water until smooth.",
+      "Steam the batter for 20 minutes.",
+      "Dust a surface with potato starch.",
+      "Shape into small acorn-sized balls.",
+      "Coat generously with kinako."
+    ]
+  },
+  {
+    "id": "meis-corn-rice",
+    "title": "Mei's Sweet Corn Rice",
+    "movieInspiration": "My Neighbor Totoro",
+    "tags": ["Lunch","Rice","Vegetarian"],
+    "prepTime": "10 min",
+    "cookTime": "25 min",
+    "servings": "4",
+    "difficulty": "Easy",
+    "description": "Sweet summer corn folded into fluffy rice from the countryside.",
+    "tip": "Fresh corn makes all the difference.",
+    "ingredients": [
+      "2 cups Japanese rice",
+      "2 ears sweet corn",
+      "2 tbsp butter",
+      "Salt",
+      "Black pepper",
+      "Parsley"
+    ],
+    "instructions": [
+      "Cook rice for 20 minutes.",
+      "Boil corn for 8 minutes.",
+      "Slice kernels from the cob.",
+      "Fold butter and corn into hot rice.",
+      "Season lightly and garnish with parsley."
+    ]
+  },
+  {
+    "id": "satsukis-bento",
+    "title": "Satsuki's Countryside Bento",
+    "movieInspiration": "My Neighbor Totoro",
+    "tags": ["Lunch","Bento"],
+    "prepTime": "25 min",
+    "cookTime": "20 min",
+    "servings": "2",
+    "difficulty": "Medium",
+    "description": "A colorful homemade lunch packed with vegetables, rice and tamagoyaki.",
+    "tip": "Pack the rice after it cools slightly to prevent condensation.",
+    "ingredients": [
+      "2 cups cooked rice",
+      "2 eggs",
+      "1 carrot",
+      "Broccoli florets",
+      "Pickled plum",
+      "Soy sauce",
+      "Sugar"
+    ],
+    "instructions": [
+      "Cook tamagoyaki for 6 minutes.",
+      "Steam broccoli for 5 minutes.",
+      "Slice carrots and cook for 4 minutes.",
+      "Fill half the bento with rice.",
+      "Arrange vegetables and egg neatly before adding the pickled plum."
+    ]
+  }
+]
+
+[
+  {
+    "id": "hakus-herbal-soup",
+    "title": "Haku's Herbal Soup",
+    "movieInspiration": "Spirited Away",
+    "tags": ["Dinner", "Soup", "Comfort Food", "Vegetarian"],
+    "prepTime": "15 min",
+    "cookTime": "30 min",
+    "servings": "4",
+    "difficulty": "Easy",
+    "description": "A delicate vegetable broth infused with mountain herbs that feels both calming and restorative.",
+    "tip": "Add fresh herbs only during the last minute to preserve their aroma.",
+    "ingredients": [
+      "1 tbsp sesame oil",
+      "1 onion, sliced",
+      "2 carrots, sliced",
+      "4 shiitake mushrooms",
+      "4 cups vegetable stock",
+      "1 cup napa cabbage",
+      "1 tsp grated ginger",
+      "1 tbsp soy sauce",
+      "Fresh parsley",
+      "Salt"
+    ],
+    "instructions": [
+      "Heat sesame oil and cook the onion for 5 minutes.",
+      "Add carrots, mushrooms and ginger then cook for 4 minutes.",
+      "Pour in vegetable stock and simmer for 20 minutes.",
+      "Add cabbage and soy sauce then cook for 5 minutes.",
+      "Finish with fresh parsley before serving."
+    ]
+  },
+  {
+    "id": "osonos-country-loaf",
+    "title": "Osono's Country Bread",
+    "movieInspiration": "Kiki's Delivery Service",
+    "tags": ["Bakery", "Breakfast"],
+    "prepTime": "25 min",
+    "cookTime": "35 min",
+    "servings": "1 loaf",
+    "difficulty": "Medium",
+    "description": "A rustic bakery loaf with a crisp crust and soft, airy center fresh from Osono's oven.",
+    "tip": "Place a tray of hot water in the oven to create a crisp crust.",
+    "ingredients": [
+      "3 cups bread flour",
+      "2 tsp instant yeast",
+      "1 tsp salt",
+      "1 tbsp sugar",
+      "1¼ cups warm water",
+      "1 tbsp olive oil"
+    ],
+    "instructions": [
+      "Combine flour, yeast, sugar and salt.",
+      "Mix in warm water and olive oil.",
+      "Knead the dough for 10 minutes.",
+      "Let it rise for 1 hour.",
+      "Bake for 35 minutes until golden brown."
+    ]
+  },
+  {
+    "id": "kikis-chocolate-cake",
+    "title": "Kiki's Chocolate Celebration Cake",
+    "movieInspiration": "Kiki's Delivery Service",
+    "tags": ["Dessert"],
+    "prepTime": "25 min",
+    "cookTime": "40 min",
+    "servings": "8",
+    "difficulty": "Medium",
+    "description": "A fluffy chocolate cake worthy of a birthday delivery across the city.",
+    "tip": "Allow the cake to cool completely before frosting.",
+    "ingredients": [
+      "2 cups flour",
+      "2 eggs",
+      "1 cup sugar",
+      "½ cup cocoa powder",
+      "1 tsp baking powder",
+      "1 cup milk",
+      "½ cup butter",
+      "Chocolate frosting"
+    ],
+    "instructions": [
+      "Mix dry ingredients together.",
+      "Beat eggs, milk and butter together.",
+      "Combine wet and dry ingredients.",
+      "Bake for 40 minutes.",
+      "Cool for 30 minutes before frosting."
+    ]
+  },
+  {
+    "id": "barons-afternoon-tea",
+    "title": "Baron's Afternoon Tea",
+    "movieInspiration": "The Cat Returns",
+    "tags": ["Drink", "Dessert"],
+    "prepTime": "5 min",
+    "cookTime": "10 min",
+    "servings": "2",
+    "difficulty": "Easy",
+    "description": "A fragrant Earl Grey tea served alongside honey biscuits in an elegant afternoon setting.",
+    "tip": "Never boil tea leaves directly; steep them gently.",
+    "ingredients": [
+      "2 tsp Earl Grey tea",
+      "2 cups hot water",
+      "Honey",
+      "Lemon slices",
+      "Fresh mint"
+    ],
+    "instructions": [
+      "Heat water until almost boiling for 5 minutes.",
+      "Steep tea leaves for 4 minutes.",
+      "Pour into delicate teacups.",
+      "Serve with honey and lemon."
+    ]
+  },
+  {
+    "id": "mononoke-forest-stew",
+    "title": "Mononoke Forest Stew",
+    "movieInspiration": "Princess Mononoke",
+    "tags": ["Dinner", "Comfort Food", "Stew"],
+    "prepTime": "20 min",
+    "cookTime": "45 min",
+    "servings": "6",
+    "difficulty": "Medium",
+    "description": "A hearty woodland stew filled with root vegetables and herbs gathered from the ancient forest.",
+    "tip": "Roasting the vegetables first deepens the flavor.",
+    "ingredients": [
+      "2 potatoes",
+      "2 carrots",
+      "1 onion",
+      "1 cup mushrooms",
+      "1 cup pumpkin",
+      "4 cups vegetable stock",
+      "2 tbsp olive oil",
+      "Fresh thyme",
+      "Salt",
+      "Black pepper"
+    ],
+    "instructions": [
+      "Roast the vegetables for 20 minutes.",
+      "Transfer them to a large pot.",
+      "Pour in vegetable stock and simmer for 30 minutes.",
+      "Season with thyme, salt and pepper.",
+      "Serve with warm rustic bread."
+    ]
+  }
+]
+
+[
+  {
+    "id": "sheetas-garden-soup",
+    "title": "Sheeta's Garden Vegetable Soup",
+    "movieInspiration": "Castle in the Sky",
+    "tags": ["Lunch", "Soup", "Vegetarian", "Comfort Food"],
+    "prepTime": "15 min",
+    "cookTime": "35 min",
+    "servings": "4",
+    "difficulty": "Easy",
+    "description": "A simple soup made from vegetables grown in Laputa's peaceful gardens.",
+    "tip": "Finish with a drizzle of olive oil for extra richness.",
+    "ingredients": [
+      "2 carrots",
+      "2 potatoes",
+      "1 onion",
+      "1 zucchini",
+      "4 cups vegetable stock",
+      "2 tbsp olive oil",
+      "Fresh parsley",
+      "Salt",
+      "Black pepper"
+    ],
+    "instructions": [
+      "Heat olive oil and cook onions for 5 minutes.",
+      "Add carrots, potatoes and zucchini then cook for 5 minutes.",
+      "Pour in vegetable stock and simmer for 25 minutes.",
+      "Season with salt and pepper.",
+      "Garnish with parsley before serving."
+    ]
+  },
+  {
+    "id": "pazus-fried-bread",
+    "title": "Pazu's Golden Fried Bread",
+    "movieInspiration": "Castle in the Sky",
+    "tags": ["Breakfast", "Snack", "Bakery"],
+    "prepTime": "10 min",
+    "cookTime": "10 min",
+    "servings": "4",
+    "difficulty": "Easy",
+    "description": "Golden slices of pan-fried bread with melted butter and honey.",
+    "tip": "Use day-old bread for the crispiest texture.",
+    "ingredients": [
+      "4 thick bread slices",
+      "2 tbsp butter",
+      "Honey",
+      "Powdered sugar",
+      "Fresh berries"
+    ],
+    "instructions": [
+      "Heat butter in a skillet for 2 minutes.",
+      "Fry bread until golden for 3 minutes per side.",
+      "Drizzle with honey.",
+      "Dust with powdered sugar.",
+      "Serve immediately with berries."
+    ]
+  },
+  {
+    "id": "sosukes-hot-chocolate",
+    "title": "Sosuke's Cozy Hot Chocolate",
+    "movieInspiration": "Ponyo",
+    "tags": ["Drink", "Dessert"],
+    "prepTime": "5 min",
+    "cookTime": "10 min",
+    "servings": "2",
+    "difficulty": "Easy",
+    "description": "Creamy hot chocolate perfect for rainy seaside evenings.",
+    "tip": "A pinch of cinnamon makes it extra cozy.",
+    "ingredients": [
+      "2 cups whole milk",
+      "2 tbsp cocoa powder",
+      "2 tbsp dark chocolate",
+      "2 tbsp sugar",
+      "Whipped cream",
+      "Mini marshmallows"
+    ],
+    "instructions": [
+      "Heat the milk for 5 minutes.",
+      "Whisk in cocoa powder and sugar.",
+      "Melt the chocolate into the milk for 3 minutes.",
+      "Pour into mugs.",
+      "Top with whipped cream and marshmallows."
+    ]
+  },
+  {
+    "id": "chihiros-rice-balls",
+    "title": "Chihiro's Rice Balls",
+    "movieInspiration": "Spirited Away",
+    "tags": ["Lunch", "Snack", "Rice"],
+    "prepTime": "20 min",
+    "cookTime": "20 min",
+    "servings": "6",
+    "difficulty": "Easy",
+    "description": "Soft Japanese rice balls wrapped with crisp nori, perfect for long journeys.",
+    "tip": "Wet your hands before shaping the rice.",
+    "ingredients": [
+      "3 cups cooked Japanese rice",
+      "Salt",
+      "6 nori strips",
+      "Sesame seeds",
+      "Pickled plum filling"
+    ],
+    "instructions": [
+      "Cook rice for 20 minutes.",
+      "Season lightly with salt.",
+      "Shape into triangles.",
+      "Add pickled plum filling if desired.",
+      "Wrap each rice ball with nori before serving."
+    ]
+  },
+  {
+    "id": "no-face-feast-bowl",
+    "title": "No-Face Feast Rice Bowl",
+    "movieInspiration": "Spirited Away",
+    "tags": ["Dinner", "Rice", "Comfort Food"],
+    "prepTime": "20 min",
+    "cookTime": "25 min",
+    "servings": "4",
+    "difficulty": "Medium",
+    "description": "A luxurious rice bowl piled with grilled salmon, vegetables and silky egg.",
+    "tip": "Use freshly cooked rice for the best texture.",
+    "ingredients": [
+      "4 cups steamed rice",
+      "2 salmon fillets",
+      "2 eggs",
+      "1 avocado",
+      "1 cucumber",
+      "Soy sauce",
+      "Sesame oil",
+      "Sesame seeds",
+      "Green onions"
+    ],
+    "instructions": [
+      "Grill the salmon for 10 minutes.",
+      "Cook soft scrambled eggs for 4 minutes.",
+      "Slice avocado and cucumber.",
+      "Fill bowls with warm rice.",
+      "Arrange salmon, eggs and vegetables beautifully on top.",
+      "Drizzle with soy sauce and sesame oil before serving."
+    ]
+  }
+]
+
+
+[
+  {
+    "id": "ichiraku-miso-ramen",
+    "title": "Ichiraku Miso Ramen",
+    "movieInspiration": "Naruto",
+    "tags": ["Dinner", "Noodles", "Comfort Food"],
+    "prepTime": "20 min",
+    "cookTime": "30 min",
+    "servings": "4",
+    "difficulty": "Medium",
+    "description": "A rich bowl of miso ramen inspired by Naruto's favorite ramen shop, filled with savory broth and comforting toppings.",
+    "tip": "A jammy soft-boiled egg makes every bowl taste like it came straight from Ichiraku.",
+    "ingredients": [
+      "4 portions fresh ramen noodles",
+      "5 cups chicken broth",
+      "3 tbsp white miso paste",
+      "1 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "4 soft-boiled eggs",
+      "2 cups sliced chashu pork",
+      "2 green onions, sliced",
+      "Nori sheets",
+      "Sesame seeds"
+    ],
+    "instructions": [
+      "Bring the chicken broth to a gentle simmer for 10 minutes.",
+      "Whisk in the miso paste, soy sauce and sesame oil until smooth.",
+      "Cook the ramen noodles for 3 minutes according to the package instructions.",
+      "Divide the noodles among serving bowls and pour the hot broth over them.",
+      "Top with chashu pork, soft-boiled eggs, green onions, nori and sesame seeds before serving."
+    ]
+  },
+  {
+    "id": "naruto-onigiri-trio",
+    "title": "Naruto's Onigiri Trio",
+    "movieInspiration": "Naruto",
+    "tags": ["Lunch", "Snack", "Rice"],
+    "prepTime": "20 min",
+    "cookTime": "20 min",
+    "servings": "6",
+    "difficulty": "Easy",
+    "description": "Three classic rice balls filled with salmon, tuna mayo and pickled plum for ninja training on the go.",
+    "tip": "Keep a small bowl of water nearby while shaping the rice to prevent sticking.",
+    "ingredients": [
+      "4 cups cooked Japanese rice",
+      "2 tbsp sesame seeds",
+      "2 tbsp cooked salmon flakes",
+      "2 tbsp tuna mayonnaise",
+      "2 pickled plums",
+      "6 nori strips",
+      "Salt"
+    ],
+    "instructions": [
+      "Cook the rice and allow it to cool slightly for 10 minutes.",
+      "Season lightly with salt.",
+      "Divide the rice into 6 equal portions.",
+      "Fill each portion with salmon, tuna mayonnaise or pickled plum.",
+      "Shape into triangles and wrap each with a strip of nori."
+    ]
+  },
+  {
+    "id": "luffys-giant-meat-platter",
+    "title": "Luffy's Giant Meat Platter",
+    "movieInspiration": "One Piece",
+    "tags": ["Dinner", "Meat", "Party Food"],
+    "prepTime": "25 min",
+    "cookTime": "40 min",
+    "servings": "6",
+    "difficulty": "Medium",
+    "description": "A pirate-sized feast piled high with juicy roasted meats and vegetables, perfect for celebrating another adventure.",
+    "tip": "Rest the meat for 10 minutes before slicing to keep it juicy.",
+    "ingredients": [
+      "2 lbs beef roast",
+      "8 chicken drumsticks",
+      "4 potatoes",
+      "3 carrots",
+      "2 onions",
+      "3 tbsp olive oil",
+      "2 tsp paprika",
+      "Salt",
+      "Black pepper",
+      "Fresh rosemary"
+    ],
+    "instructions": [
+      "Season all the meat generously with paprika, salt and pepper.",
+      "Roast the beef and chicken together at 400°F for 40 minutes.",
+      "Roast the vegetables alongside the meat for 30 minutes.",
+      "Rest the beef for 10 minutes before slicing.",
+      "Arrange everything on a large wooden platter and garnish with rosemary."
+    ]
+  },
+  {
+    "id": "sanjis-seafood-curry",
+    "title": "Sanji's Seafood Curry",
+    "movieInspiration": "One Piece",
+    "tags": ["Dinner", "Curry", "Seafood"],
+    "prepTime": "20 min",
+    "cookTime": "35 min",
+    "servings": "4",
+    "difficulty": "Medium",
+    "description": "A fragrant Japanese curry packed with shrimp, scallops and vegetables worthy of the Straw Hat crew.",
+    "tip": "Add the seafood near the end so it stays tender.",
+    "ingredients": [
+      "1 lb shrimp",
+      "8 scallops",
+      "1 onion",
+      "2 carrots",
+      "2 potatoes",
+      "4 cups curry sauce",
+      "2 tbsp butter",
+      "Steamed rice"
+    ],
+    "instructions": [
+      "Cook onions in butter for 5 minutes.",
+      "Add carrots and potatoes then cook for 8 minutes.",
+      "Pour in curry sauce and simmer for 20 minutes.",
+      "Add shrimp and scallops then cook for 5 minutes.",
+      "Serve immediately over steamed rice."
+    ]
+  },
+  {
+    "id": "yukihiras-garlic-steak-rice",
+    "title": "Yukihira's Garlic Steak Rice",
+    "movieInspiration": "Food Wars!",
+    "tags": ["Dinner", "Rice", "Steak"],
+    "prepTime": "20 min",
+    "cookTime": "20 min",
+    "servings": "2",
+    "difficulty": "Medium",
+    "description": "Tender slices of garlic butter steak served over fluffy rice with a rich pan sauce.",
+    "tip": "Use a very hot skillet to achieve a flavorful crust on the steak.",
+    "ingredients": [
+      "2 ribeye steaks",
+      "2 tbsp butter",
+      "4 garlic cloves, minced",
+      "2 cups cooked rice",
+      "1 tbsp soy sauce",
+      "1 tsp black pepper",
+      "2 green onions"
+    ],
+    "instructions": [
+      "Season the steaks generously with black pepper.",
+      "Sear the steaks for 4 minutes per side.",
+      "Rest the steaks for 8 minutes before slicing.",
+      "Cook the garlic in butter for 2 minutes and stir in soy sauce.",
+      "Serve sliced steak over rice and drizzle with the garlic butter sauce."
+    ]
+  }
+]
+
+[
+  {
+    "id": "yukihiras-souffle-omelette",
+    "title": "Yukihira's Soufflé Omelette",
+    "movieInspiration": "Food Wars!",
+    "tags": ["Breakfast", "Eggs", "Comfort Food"],
+    "prepTime": "15 min",
+    "cookTime": "10 min",
+    "servings": "2",
+    "difficulty": "Medium",
+    "description": "An impossibly fluffy omelette with a buttery center that melts on your tongue.",
+    "tip": "Fold gently to keep the egg whites airy.",
+    "ingredients": [
+      "4 eggs, separated",
+      "2 tbsp milk",
+      "1 tbsp butter",
+      "1 tsp salt",
+      "1 tsp sugar",
+      "Black pepper",
+      "Fresh chives"
+    ],
+    "instructions": [
+      "Beat the egg yolks with milk, salt and pepper.",
+      "Whip the egg whites with sugar until stiff peaks form for about 5 minutes.",
+      "Fold the whites gently into the yolks.",
+      "Melt butter in a non-stick pan over low heat.",
+      "Cook the omelette covered for 6 minutes until fluffy.",
+      "Fold, garnish with chives and serve immediately."
+    ]
+  },
+  {
+    "id": "mitsuhas-mountain-bento",
+    "title": "Mitsuha's Mountain Bento",
+    "movieInspiration": "Your Name",
+    "tags": ["Lunch", "Bento", "Rice"],
+    "prepTime": "20 min",
+    "cookTime": "25 min",
+    "servings": "2",
+    "difficulty": "Easy",
+    "description": "A colorful countryside bento inspired by peaceful mornings in Itomori.",
+    "tip": "Arrange colorful vegetables for the prettiest lunch box.",
+    "ingredients": [
+      "2 cups steamed rice",
+      "2 eggs",
+      "1 carrot",
+      "Broccoli florets",
+      "Teriyaki chicken",
+      "Cherry tomatoes",
+      "Sesame seeds"
+    ],
+    "instructions": [
+      "Cook the rice for 20 minutes.",
+      "Prepare a rolled omelette for 6 minutes.",
+      "Steam the broccoli and carrots for 5 minutes.",
+      "Slice the teriyaki chicken.",
+      "Arrange everything neatly in a bento box and sprinkle sesame seeds over the rice."
+    ]
+  },
+  {
+    "id": "takis-cafe-sandwich",
+    "title": "Taki's Café Sandwich",
+    "movieInspiration": "Your Name",
+    "tags": ["Lunch", "Sandwich"],
+    "prepTime": "10 min",
+    "cookTime": "5 min",
+    "servings": "2",
+    "difficulty": "Easy",
+    "description": "A toasted café sandwich layered with fresh vegetables, ham and melted cheese.",
+    "tip": "Toast the bread with butter for extra crunch.",
+    "ingredients": [
+      "4 slices sourdough bread",
+      "4 slices smoked ham",
+      "2 slices cheddar cheese",
+      "Lettuce",
+      "Tomato slices",
+      "Butter",
+      "Mayonnaise"
+    ],
+    "instructions": [
+      "Butter both sides of the bread.",
+      "Toast the bread for 3 minutes.",
+      "Layer ham, cheese, lettuce and tomato.",
+      "Grill the sandwich for 2 minutes until the cheese melts.",
+      "Slice diagonally before serving."
+    ]
+  },
+  {
+    "id": "suzumes-roadside-curry",
+    "title": "Suzume's Roadside Curry",
+    "movieInspiration": "Suzume",
+    "tags": ["Dinner", "Curry", "Comfort Food"],
+    "prepTime": "20 min",
+    "cookTime": "35 min",
+    "servings": "4",
+    "difficulty": "Easy",
+    "description": "A comforting Japanese curry enjoyed during a long journey across the country.",
+    "tip": "Grate a little apple into the curry for gentle sweetness.",
+    "ingredients": [
+      "1 lb chicken thighs",
+      "2 potatoes",
+      "2 carrots",
+      "1 onion",
+      "4 cups Japanese curry sauce",
+      "2 tbsp vegetable oil",
+      "Steamed rice"
+    ],
+    "instructions": [
+      "Cook the onions in oil for 5 minutes.",
+      "Brown the chicken for 8 minutes.",
+      "Add potatoes and carrots then cook for 5 minutes.",
+      "Pour in curry sauce and simmer for 25 minutes.",
+      "Serve hot over steamed rice."
+    ]
+  },
+  {
+    "id": "sunshine-burger",
+    "title": "Sunshine Burger",
+    "movieInspiration": "Weathering With You",
+    "tags": ["Lunch", "Burger"],
+    "prepTime": "15 min",
+    "cookTime": "15 min",
+    "servings": "2",
+    "difficulty": "Easy",
+    "description": "A juicy burger served on a bright sunny afternoon after the rain finally clears.",
+    "tip": "Toast the buns lightly to keep them from getting soggy.",
+    "ingredients": [
+      "2 burger buns",
+      "2 beef patties",
+      "2 slices cheddar cheese",
+      "Lettuce",
+      "Tomato",
+      "Caramelized onions",
+      "Burger sauce"
+    ],
+    "instructions": [
+      "Grill the burger patties for 5 minutes per side.",
+      "Melt the cheese during the final minute.",
+      "Toast the burger buns for 2 minutes.",
+      "Layer lettuce, tomato, burger, onions and sauce.",
+      "Serve immediately with crispy fries."
+    ]
+  }
+]
+
+[
+  {
+    "id": "rainy-day-soup",
+    "title": "Rainy Day Tomato Soup",
+    "movieInspiration": "Weathering With You",
+    "tags": ["Lunch", "Soup", "Comfort Food", "Vegetarian"],
+    "prepTime": "15 min",
+    "cookTime": "30 min",
+    "servings": "4",
+    "difficulty": "Easy",
+    "description": "A warm roasted tomato soup that brings comfort during long rainy afternoons in Tokyo.",
+    "tip": "Serve with grilled cheese for the ultimate rainy-day meal.",
+    "ingredients": [
+      "6 ripe tomatoes",
+      "1 onion, diced",
+      "4 garlic cloves",
+      "2 tbsp olive oil",
+      "3 cups vegetable stock",
+      "1/2 cup heavy cream",
+      "Fresh basil",
+      "Salt",
+      "Black pepper"
+    ],
+    "instructions": [
+      "Roast the tomatoes and garlic at 400°F for 20 minutes.",
+      "Cook the onion in olive oil for 5 minutes.",
+      "Add the roasted vegetables and vegetable stock.",
+      "Simmer everything together for 15 minutes.",
+      "Blend until smooth, stir in the cream, and cook for 3 more minutes.",
+      "Garnish with basil before serving."
+    ]
+  },
+  {
+    "id": "anyas-peanut-cookies",
+    "title": "Anya's Peanut Cookies",
+    "movieInspiration": "Spy × Family",
+    "tags": ["Dessert", "Cookies", "Snack"],
+    "prepTime": "15 min",
+    "cookTime": "12 min",
+    "servings": "18 cookies",
+    "difficulty": "Easy",
+    "description": "Crunchy peanut butter cookies inspired by Anya's favorite snack.",
+    "tip": "Do not overbake—the cookies continue cooking as they cool.",
+    "ingredients": [
+      "1 cup peanut butter",
+      "1/2 cup butter",
+      "3/4 cup brown sugar",
+      "1 egg",
+      "1 tsp vanilla",
+      "1 cup flour",
+      "1 tsp baking soda"
+    ],
+    "instructions": [
+      "Cream the butter, peanut butter and sugar together for 3 minutes.",
+      "Beat in the egg and vanilla.",
+      "Mix in the flour and baking soda.",
+      "Roll into small balls and flatten with a fork.",
+      "Bake at 350°F for 12 minutes.",
+      "Cool for 10 minutes before serving."
+    ]
+  },
+  {
+    "id": "yors-beef-stew",
+    "title": "Yor's Sunday Beef Stew",
+    "movieInspiration": "Spy × Family",
+    "tags": ["Dinner", "Stew", "Comfort Food"],
+    "prepTime": "20 min",
+    "cookTime": "2 hours",
+    "servings": "6",
+    "difficulty": "Medium",
+    "description": "A surprisingly delicious beef stew that even Loid would happily request again.",
+    "tip": "Low and slow cooking makes the beef incredibly tender.",
+    "ingredients": [
+      "2 lbs beef chuck",
+      "3 carrots",
+      "3 potatoes",
+      "1 onion",
+      "2 tbsp tomato paste",
+      "4 cups beef stock",
+      "2 tbsp butter",
+      "Fresh thyme",
+      "Salt",
+      "Pepper"
+    ],
+    "instructions": [
+      "Brown the beef in butter for 8 minutes.",
+      "Cook the onions for 5 minutes.",
+      "Add tomato paste and stir for 2 minutes.",
+      "Pour in the beef stock and simmer for 1 hour 30 minutes.",
+      "Add the potatoes and carrots then cook for another 30 minutes.",
+      "Season with thyme, salt and pepper before serving."
+    ]
+  },
+  {
+    "id": "tanjiros-sweet-dango",
+    "title": "Tanjiro's Sweet Dango",
+    "movieInspiration": "Demon Slayer",
+    "tags": ["Dessert", "Snack", "Traditional"],
+    "prepTime": "20 min",
+    "cookTime": "10 min",
+    "servings": "12 skewers",
+    "difficulty": "Easy",
+    "description": "Soft rice dumplings brushed with a glossy sweet soy glaze after a long journey.",
+    "tip": "Keep the dango covered with a damp towel so they stay soft.",
+    "ingredients": [
+      "2 cups rice flour",
+      "3/4 cup warm water",
+      "1/4 cup sugar",
+      "2 tbsp soy sauce",
+      "2 tbsp mirin",
+      "1 tbsp cornstarch"
+    ],
+    "instructions": [
+      "Mix the rice flour and warm water into a smooth dough.",
+      "Shape into small balls.",
+      "Boil the dumplings for 5 minutes until they float.",
+      "Thread onto skewers.",
+      "Cook the glaze for 3 minutes and brush generously over the dango."
+    ]
+  },
+  {
+    "id": "hashira-festival-bento",
+    "title": "Hashira Festival Bento",
+    "movieInspiration": "Demon Slayer",
+    "tags": ["Lunch", "Bento", "Rice"],
+    "prepTime": "30 min",
+    "cookTime": "25 min",
+    "servings": "2",
+    "difficulty": "Medium",
+    "description": "A colorful festival lunch packed with grilled chicken, vegetables and seasoned rice.",
+    "tip": "Separate hot and cold ingredients until just before packing the bento.",
+    "ingredients": [
+      "2 cups cooked rice",
+      "2 grilled chicken thighs",
+      "1 rolled omelette",
+      "Broccoli florets",
+      "Pickled radish",
+      "Cherry tomatoes",
+      "Sesame seeds"
+    ],
+    "instructions": [
+      "Prepare all the cooked ingredients.",
+      "Allow everything to cool for 10 minutes.",
+      "Fill the bento with rice.",
+      "Arrange the chicken, omelette and vegetables neatly.",
+      "Sprinkle sesame seeds over the rice before closing the box."
+    ]
+  }
+]

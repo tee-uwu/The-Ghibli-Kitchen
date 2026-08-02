@@ -1,0 +1,342 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Ghibli Kitchen design system.
+ * Storybook watercolor earth tones: rich sage, glowing hearth amber, honey butter, cream paper.
+ * Nocturnal grimoire dark mode: deep obsidian slate, magical forest emerald, warm lantern glow.
+ * All colors in oklch.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-paper: var(--paper);
+  --color-paper-edge: var(--paper-edge);
+  --color-sage: var(--sage);
+  --color-sage-deep: var(--sage-deep);
+  --color-terracotta: var(--terracotta);
+  --color-honey: var(--honey);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-sky: var(--sky);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-display: "Playfair Display", "Cormorant Garamond", "Fraunces", Georgia, serif;
+  --font-hand: "Caveat", cursive, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-page-turn: page-turn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-drift: drift 9s ease-in-out infinite;
+  --animate-steam: steam 4.5s ease-in-out infinite;
+}
+
+:root {
+  --radius: 1rem;
+
+  --paper: oklch(0.97 0.016 90);
+  --paper-edge: oklch(0.93 0.024 88);
+  --sage: oklch(0.72 0.065 145);
+  --sage-deep: oklch(0.44 0.07 148);
+  --terracotta: oklch(0.62 0.145 40);
+  --honey: oklch(0.88 0.12 85);
+  --ink: oklch(0.26 0.035 60);
+  --ink-soft: oklch(0.48 0.03 68);
+  --sky: oklch(0.86 0.06 220);
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: oklch(0.99 0.01 90);
+  --card-foreground: var(--ink);
+  --popover: oklch(0.99 0.01 90);
+  --popover-foreground: var(--ink);
+  --primary: var(--sage-deep);
+  --primary-foreground: oklch(0.985 0.01 90);
+  --secondary: oklch(0.935 0.035 125);
+  --secondary-foreground: var(--sage-deep);
+  --muted: oklch(0.94 0.02 90);
+  --muted-foreground: var(--ink-soft);
+  --accent: var(--terracotta);
+  --accent-foreground: oklch(0.985 0.01 90);
+  --destructive: oklch(0.58 0.17 28);
+  --destructive-foreground: oklch(0.985 0.01 90);
+  --border: oklch(0.88 0.025 84);
+  --input: oklch(0.90 0.024 84);
+  --ring: var(--sage);
+
+  --chart-1: var(--sage);
+  --chart-2: var(--terracotta);
+  --chart-3: var(--honey);
+  --chart-4: var(--sky);
+  --chart-5: var(--sage-deep);
+  --sidebar: var(--paper);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--sage-deep);
+  --sidebar-primary-foreground: oklch(0.985 0.01 90);
+  --sidebar-accent: oklch(0.935 0.035 125);
+  --sidebar-accent-foreground: var(--sage-deep);
+  --sidebar-border: oklch(0.88 0.025 84);
+  --sidebar-ring: var(--sage);
+
+  --shadow-soft: 0 2px 6px oklch(0.35 0.05 60 / 0.06), 0 12px 28px -12px oklch(0.35 0.05 60 / 0.18);
+  --shadow-lifted: 0 6px 12px oklch(0.35 0.05 60 / 0.08), 0 24px 48px -18px oklch(0.35 0.05 60 / 0.28);
+  --shadow-spine: inset 14px 0 24px -18px oklch(0.3 0.05 60 / 0.45);
+  --gradient-paper: linear-gradient(
+    170deg,
+    oklch(0.99 0.012 92) 0%,
+    oklch(0.96 0.022 88) 100%
+  );
+  --gradient-sky: linear-gradient(
+    180deg,
+    oklch(0.935 0.04 210) 0%,
+    oklch(0.97 0.016 90) 70%
+  );
+}
+
+.dark {
+  /* Warm midnight hearth, antique cedar & enchanted lantern aesthetic */
+  --paper: oklch(0.185 0.022 55);
+  --paper-edge: oklch(0.23 0.028 60);
+  --background: oklch(0.145 0.018 55);
+  --foreground: oklch(0.96 0.02 85);
+  --card: oklch(0.195 0.025 55);
+  --card-foreground: oklch(0.96 0.02 85);
+  --popover: oklch(0.21 0.026 55);
+  --popover-foreground: oklch(0.96 0.02 85);
+
+  --primary: oklch(0.76 0.12 145);
+  --primary-foreground: oklch(0.14 0.025 145);
+  --secondary: oklch(0.26 0.035 140);
+  --secondary-foreground: oklch(0.90 0.08 140);
+  --muted: oklch(0.22 0.02 55);
+  --muted-foreground: oklch(0.74 0.032 75);
+  --accent: oklch(0.78 0.16 65);
+  --accent-foreground: oklch(0.15 0.025 65);
+  --destructive: oklch(0.65 0.18 28);
+  --destructive-foreground: oklch(0.985 0.01 90);
+  --border: oklch(0.32 0.025 60 / 55%);
+  --input: oklch(0.36 0.03 60 / 60%);
+  --ring: oklch(0.78 0.16 65);
+
+  --sage: oklch(0.76 0.12 145);
+  --sage-deep: oklch(0.66 0.11 145);
+  --terracotta: oklch(0.74 0.16 45);
+  --honey: oklch(0.85 0.14 80);
+  --ink: oklch(0.96 0.02 85);
+  --ink-soft: oklch(0.76 0.028 75);
+  --sky: oklch(0.78 0.08 210);
+
+  --chart-1: oklch(0.76 0.12 145);
+  --chart-2: oklch(0.74 0.16 45);
+  --chart-3: oklch(0.85 0.14 80);
+  --chart-4: oklch(0.78 0.08 210);
+  --chart-5: oklch(0.66 0.11 145);
+
+  --sidebar: oklch(0.185 0.022 55);
+  --sidebar-foreground: oklch(0.96 0.02 85);
+  --sidebar-primary: oklch(0.76 0.12 145);
+  --sidebar-primary-foreground: oklch(0.14 0.025 145);
+  --sidebar-accent: oklch(0.26 0.035 140);
+  --sidebar-accent-foreground: oklch(0.90 0.08 140);
+  --sidebar-border: oklch(0.32 0.025 60 / 55%);
+  --sidebar-ring: oklch(0.78 0.16 65);
+
+  --shadow-soft: 0 4px 16px -2px oklch(0.05 0.015 50 / 0.6), 0 2px 6px oklch(0.05 0.015 50 / 0.4);
+  --shadow-lifted: 0 16px 38px -8px oklch(0.03 0.012 50 / 0.85), 0 0 0 1px oklch(0.48 0.04 70 / 0.3);
+  --shadow-spine: inset 16px 0 28px -16px oklch(0.02 0.01 50 / 0.95);
+  --gradient-paper: linear-gradient(
+    170deg,
+    oklch(0.22 0.028 58) 0%,
+    oklch(0.185 0.024 52) 100%
+  );
+  --gradient-sky: linear-gradient(
+    180deg,
+    oklch(0.22 0.03 45) 0%,
+    oklch(0.145 0.018 55) 70%
+  );
+}
+
+/* Atmospheric watercolor glow textures */
+.dark .paper-grain::after {
+  opacity: 0.38;
+  background-image: radial-gradient(
+      circle at 18% 22%,
+      oklch(0.78 0.16 65 / 0.18) 0,
+      transparent 45%
+    ),
+    radial-gradient(circle at 82% 12%, oklch(0.76 0.12 145 / 0.16) 0, transparent 40%),
+    radial-gradient(circle at 62% 88%, oklch(0.85 0.14 80 / 0.14) 0, transparent 48%);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-turn {
+  from {
+    opacity: 0;
+    transform: perspective(1400px) rotateY(-9deg) translateX(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1400px) rotateY(0deg) translateX(0);
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+  50% {
+    transform: translateY(-10px) translateX(6px);
+  }
+}
+
+@keyframes steam {
+  0% {
+    opacity: 0;
+    transform: translateY(4px) scaleX(0.9);
+  }
+  40% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-22px) scaleX(1.25);
+  }
+}
+
+@utility shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+@utility shadow-lifted {
+  box-shadow: var(--shadow-lifted);
+}
+
+@utility book-spine {
+  box-shadow: var(--shadow-spine);
+}
+
+@utility paper-grain {
+  background-image: var(--gradient-paper);
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    background-image: radial-gradient(
+        circle at 18% 22%,
+        oklch(0.86 0.05 92 / 0.35) 0,
+        transparent 42%
+      ),
+      radial-gradient(circle at 82% 12%, oklch(0.88 0.04 145 / 0.3) 0, transparent 38%),
+      radial-gradient(circle at 62% 88%, oklch(0.86 0.05 42 / 0.22) 0, transparent 45%);
+  }
+}
+
+@utility card-hover {
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  &:hover {
+    transform: translateY(-6px) rotate(-0.3deg);
+    box-shadow: var(--shadow-lifted);
+  }
+}
+
+.clip-ribbon {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+}
+
+/* Reduced motion: user setting wins, OS preference is the fallback. */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    letter-spacing: -0.011em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background: oklch(0.84 0.14 85 / 0.45);
+  }
+}
